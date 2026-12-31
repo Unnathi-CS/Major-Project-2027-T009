@@ -35,7 +35,8 @@ This project proposes a **software-only, deep learning-based framework** that pr
 ---
 
 synopsis document - google docs - https://docs.google.com/document/d/1Pj0AelAJg-39uR1YTHZMawLKjTrKWL8VZ_Tz1FaMJEQ/edit?usp=sharing
-                  - latex -overleaf-https://www.overleaf.com/project/6b34964d7b9ea764e1740532/share#5803bb27d06129bace1e117ee32a1aea938ae734c4dbdfef
+                  
+overleaf-https://www.overleaf.com/project/6b34964d7b9ea764e1740532/share#5803bb27d06129bace1e117ee32a1aea938ae734c4dbdfef
 
 ## Repository Structure
 ```text
